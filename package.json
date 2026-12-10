@@ -1,0 +1,32 @@
+{
+  "name": "apibreak",
+  "version": "0.1.0",
+  "description": "Detect breaking changes between two OpenAPI specs: removed endpoints, newly required parameters, dropped response fields, narrowed enums",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "apibreak": "bin/apibreak.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "openapi",
+    "api",
+    "breaking-changes",
+    "compatibility",
+    "governance",
+    "semver"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
